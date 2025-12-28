@@ -1,0 +1,8 @@
+from Bio.Seq import Seq
+
+seq = Seq("ATGCGATACGCTTACGATCG")
+motif = "TCG"
+
+location = seq.find(motif)
+print("Motif found at position:", location)
+  
